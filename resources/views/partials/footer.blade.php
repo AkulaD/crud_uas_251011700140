@@ -29,7 +29,7 @@
         </div>
 
         <div class="pt-3 d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small text-muted text-center text-sm-start">
-            <div>2026 &copy; Inventaris Lab SMKN 6</div>
+            <div>2026 &copy; Shaka Banuasta</div>
             <div>Smart Lab Inventory System</div>
         </div>
     </div>
