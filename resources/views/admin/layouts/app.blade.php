@@ -67,7 +67,7 @@
             </main>
 
             <footer class="bg-white border-top px-3 px-md-4 py-3 small text-muted d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 text-center text-sm-start">
-                <div>2026 &copy; Inventaris Lab SMKN 6</div>
+                <div>2026 &copy; Shaka Banuasta</div>
                 <div>Smart Lab Inventory System</div>
             </footer>
         </div>
